@@ -1,0 +1,33 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+
+# Build outputs
+/dist
+/out
+
+# Visual Studio Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# OneDrive temp (common in your environment)
+~$*
+
+# SQLite DB (build output folder Datos)
+**/Datos/*.sqlite
