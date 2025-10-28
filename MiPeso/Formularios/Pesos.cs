@@ -102,10 +102,10 @@ namespace MiPeso.Formularios
 
                 using var sw = new StreamWriter(sfd.FileName, false, System.Text.Encoding.UTF8);
                 // Header
-                sw.WriteLine("Fecha,PesoKg,IMC,GrasaCorporal,PerdidaGrasa,GrasaSubcutanea,GrasaVisceral,AguaCorporal,MusculoEsqueletico,MasaMuscular,MasaEsqueletica,Proteina,BMR,EdadCorporal");
+                sw.WriteLine("Fecha;PesoKg;IMC;GrasaCorporal;PerdidaGrasa;GrasaSubcutanea;GrasaVisceral;AguaCorporal;MusculoEsqueletico;MasaMuscular;MasaEsqueletica;Proteina;BMR;EdadCorporal");
                 foreach (var p in list)
                 {
-                    sw.WriteLine($"{p.Fecha:yyyy-MM-dd},{p.PesoKg:F2},{p.Imc:F2},{p.GrasaCorporal:F2},{p.PerdidaGrasa:F2},{p.GrasaSubcutanea:F2},{p.GrasaVisceral:F2},{p.AguaCorporal:F2},{p.MusculoEsqueletico:F2},{p.MasaMuscular:F2},{p.MasaEsqueletica:F2},{p.Proteina:F2},{p.Bmr:F2},{p.EdadCorporal:F2}");
+                    sw.WriteLine($"{p.Fecha:yyyy-MM-dd};{p.PesoKg:F2};{p.Imc:F2};{p.GrasaCorporal:F2};{p.PerdidaGrasa:F2};{p.GrasaSubcutanea:F2};{p.GrasaVisceral:F2};{p.AguaCorporal:F2};{p.MusculoEsqueletico:F2};{p.MasaMuscular:F2};{p.MasaEsqueletica:F2};{p.Proteina:F2};{p.Bmr:F2};{p.EdadCorporal:F2}");
                 }
 
                 MessageBox.Show("Exportación completada.", "OK", MessageBoxButtons.OK, MessageBoxIcon.Information);
