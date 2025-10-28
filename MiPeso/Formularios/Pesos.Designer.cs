@@ -33,6 +33,7 @@ namespace MiPeso.Formularios
             btnAñadir = new Button();
             btnEditar = new Button();
             btnEliminar = new Button();
+            btnExport = new Button();
             chartPesos = new Chart();
             ((ISupportInitialize)dgvPesos).BeginInit();
             ((ISupportInitialize)chartPesos).BeginInit();
@@ -86,19 +87,29 @@ namespace MiPeso.Formularios
             btnEliminar.Text = "Eliminar";
             btnEliminar.UseVisualStyleBackColor = true;
             // 
+            // btnExport
+            // 
+            btnExport.Location = new Point(348, 270);
+            btnExport.Name = "btnExport";
+            btnExport.Size = new Size(100, 35);
+            btnExport.TabIndex = 5;
+            btnExport.Text = "Exportar";
+            btnExport.UseVisualStyleBackColor = true;
+            // 
             // chartPesos
             // 
             chartPesos.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             chartPesos.Location = new Point(12, 320);
             chartPesos.Name = "chartPesos";
             chartPesos.Size = new Size(1671, 220);
-            chartPesos.TabIndex = 5;
+            chartPesos.TabIndex = 6;
             chartPesos.Text = "chartPesos";
             // 
             // Pesos
             // 
             ClientSize = new Size(1695, 560);
             Controls.Add(chartPesos);
+            Controls.Add(btnExport);
             Controls.Add(btnEliminar);
             Controls.Add(btnEditar);
             Controls.Add(btnAñadir);
@@ -117,22 +128,7 @@ namespace MiPeso.Formularios
         private Button btnAñadir;
         private Button btnEditar;
         private Button btnEliminar;
+        private Button btnExport;
         private Chart chartPesos;
-
-        private DataGridViewTextBoxColumn colId;
-        private DataGridViewTextBoxColumn colFecha;
-        private DataGridViewTextBoxColumn colPeso;
-        private DataGridViewTextBoxColumn colImc;
-        private DataGridViewTextBoxColumn colGrasaCorporal;
-        private DataGridViewTextBoxColumn colPerdidaGrasa;
-        private DataGridViewTextBoxColumn colGrasaSubcutanea;
-        private DataGridViewTextBoxColumn colGrasaVisceral;
-        private DataGridViewTextBoxColumn colAguaCorporal;
-        private DataGridViewTextBoxColumn colMusculoEsqueletico;
-        private DataGridViewTextBoxColumn colMasaMuscular;
-        private DataGridViewTextBoxColumn colMasaEsqueletica;
-        private DataGridViewTextBoxColumn colProteina;
-        private DataGridViewTextBoxColumn colBmr;
-        private DataGridViewTextBoxColumn colEdadCorporal;
     }
 }
